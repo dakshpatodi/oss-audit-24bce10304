@@ -1,7 +1,7 @@
 # Open Source Audit Project
 
 ## Student Details
-- Name: Sarvagya Jain(24BCE10087)
+- Name: Daksh Patodi(24BCE10304)
 - Course: Open Source Software
 - Project Title: Open Source Audit
 
